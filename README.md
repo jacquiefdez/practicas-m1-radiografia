@@ -330,3 +330,8 @@ La ampliación a otros deportes o centros estará condicionada a que el piloto d
 J²E Sport Intelligence es una empresa ficticia creada con fines académicos. El CAR de Sant Cugat y el proyecto FlexoSkiBoots II son reales.
 
 La arquitectura tecnológica, el proyecto piloto, los ejemplos de rendimiento y las estimaciones de volumen y valor económico son propuestas propias del grupo y no representan resultados reales de una implantación en el CAR.
+
+
+#Reflexión individual
+2 estrellas: Compartí la información resumida y clara. Al grano.
+Un deseo: Más precisión al compartir los datos o fuente de la información.
